@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JX Car</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        header{
+            width: 100%;
+            text-align: center;
+            color: white;
+        }
+        .title{
+            font-size: 40px;
+        }
+        .subtitle{
+            font-size: 20px;
+        }
+        .sticky-nav{
+            position: sticky;
+            top: 0;
+            left: 0;
+            background-color: white;
+            width: 100%;
+            margin: 0;
+        }
+        ul{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            padding: 20px;
+            margin: auto;
+        }
+        .content-section{
+            padding: 20px;
+            width: 100%;
+            height: 100vh;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        .logo{
+            width: 500px;
+            height: 400px;
+        }
+        h2{
+           color: white;
+        }
+        #section1{
+            text-align: center;
+            color: white;
+            padding: 10px;
+        }
+        #section2{
+            background-color: gray;
+        }
+        #section3{
+            background-color: lightgray;
+        }
+        #section4{
+            background-color: lightgray;
+        }
+        #section5{
+            text-align: center;
+            font-size: 50px;
+            color: white;
+        }
+        .main{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            gap: 10px;
+            text-align: center;
+        }
+        img{
+            width: 350px;
+            height: 200px;
+            border-radius: 15px 15px 0 0 ;
+        }
+        .card{
+            background-color: white;
+            border-radius: 15px;
+            text-align: center;
+            width: 350px;
+            height: 550px;
+        }
+         button{
+            margin-top: auto;
+            color: white;
+            background-color: blue;
+            padding: 10px;
+            border-radius: 15px;
+            border: 1px;
+            width: 250px;
+        }
+        button:hover{
+            background-color: gray;
+            width: 260px;
+            padding: 15px;
+            border: 1px;
+            border-radius: 15px;
+        }
+        .category{
+            text-align: center;
+            font-size: 50px;
+        }
+        .name{
+            color: black;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="title">JX Car</h1>
+        <p class="subtitle">JX Car is an automotive company focused on providing reliable, stylish, and affordable vehicles with excellent customer service.</p>
+    </header>
+    <nav class="sticky-nav">
+        <ul>
+            <li ><a href="#section1">Home</a></li>
+            <li><a href="#section2">Luxury</a></li>
+            <li><a href="#section3">Sports</a></li>
+            <li><a href="#section4">Hyper</a></li>
+            <li><a href="#section5">End</a></li>
+        </ul>
+    </nav>
+    <section id="section1" class="content-section">
+        <img class="logo" src="car.jpeg.png" alt="Logo">
+        <h2>Welcome to JX Car, where quality meets reliability. We are committed to offering stylish and affordable vehicles while delivering a smooth and trustworthy experience for every customer.</h2>
+    </section>
+    <section id="section2" class="content-section">
+        <h2 class="category">Luxury Car</h2>
+        <div class="main">
+            <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/gS-LUpqxlHs1FrSKWCT71RtoymmqjK6tU4nRh2Ocx8wzx9BtYbx3vjjJKdLN0vSaupxH1288G1_GIaoIVHd34RAgNI5DMLxattWx0oA_gvsREElwykfu5qKSNXqbItE4eFk9f5_KqQXojuZOVHM4z1hSs4kEOHLPQYukn6NF4MBJmV69y2ifH0SNlYYdaSGM?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Rolls-Royce Phantom</h2>
+                    <h3>Highlight</h3>
+                    <p>Ultra-luxury interior, hand-crafted details, extremely smooth ride</p>
+                    <h3>Price</h3>
+                    <p>RM2,100,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://cdn.motor1.com/images/mgl/Oo3OzL/789:0:4667:4667/one-of-one-bentley-continental-gt-speed.webp" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Bentley Continental GT</h2>
+                    <h3>Highlight</h3>
+                    <p>Combines luxury with high performance</p>
+                    <h3>Price</h3>
+                    <p>RM1,100,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://images.hgmsites.net/hug/2025-mercedes-benz-s-class_100947464_h.webp" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Mercedes-Benz S-Class</h2>
+                    <h3>Highlight</h3>
+                    <p>Advanced technology, comfort, and safety</p>
+                    <h3>Price</h3>
+                    <p>RM560.000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/FXEJfeeRHi62417NmwoYKfibL5AAC75mLdeSEBDCC_uyPfnuOl9p3HyAHljDCIGtz7WJ-1x6P3Cmb4uGUMSkwnqd-EdhuyDoCyY9FhePjx186DnNz9Hzwbja58r76fsAmjfDWsF_JAmxLCVlRZGFAdNw3GYMkdRra4gmoORSxpPjDt1U1zD_UMA4mu8UEMzO?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">BMW 7 Series</h2>
+                    <h3>Highlight</h3>
+                    <p>Modern tech, luxury comfort, executive feel</p>
+                    <h3>Price</h3>
+                    <p>RM470,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="section3" class="content-section">
+        <h2 class="category">Sports Car</h2>
+        <div class="main">
+            <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/q_3nA0NrUE-j6pTyfT6NZccwMKVvtoIpfysL7gvfBQJ_I1ADFjfmRIVY66WRybsST2yAtE_acT6JUQ1zHn0LkAAWW9XZJjcijLjwt5gS0N2J9_3u4KePB00It4BY5ZdoYj3-IFOUjqxBT8xqIfbZ_oLwGQ3khuZs7Lgq2ywuotwfi9QcceghJpQLsff9iHpT?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Lamborghini Huracán</h2>
+                    <h3>Highlight</h3>
+                    <p>Aggressive design, extreme performance</p>
+                    <h3>Price</h3>
+                    <p>RM1,200,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRgmTasdCuEBhAtGzu1cz7ASQxCdxlimNEfI7pEmrditAlviku9NNbFG8&s=10" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Porsche 911 Turbo S</h2>
+                    <h3>Highlight</h3>
+                    <p>Everyday usability with supercar speed</p>
+                    <h3>Price</h3>
+                    <p>RM1,100,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/DD7SWluyChJS5xGywsum8Rm9qY6ckNL3IGXomVeEXqyxJsZJFRkYte2UgQy4hai85x3EIoEzzsTIDg82gt91RBNi2_fWnDs9hoV4XWXNSrjquVodctLMyEyms_mCs_bvqQt-G8q8WGfGxHSIY7WEGuSvsu0EamKT8SlYzf64-2U?purpose=inline" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Ferrari 488 GTB</h2>
+                    <h3>Highlight</h3>
+                    <p>Iconic Ferrari performance and sound</p>
+                    <h3>Price</h3>
+                    <p>RM1,500,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+              <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/hIKoBzoUndgL5uzuh6PcqeBK7h6KaS4nwQHoC_t01nofHMnRF8vC7hse4MSm19jKcAkYTIIaJ45QdGyuG5NVeAi4t-pQEJRafWl-3G_zC51F3taUVc6hsMELFNuygD4dpqERwXea5ElCsFat7qwap7Zr_Rbrxo-ofTSKt3yMjCTozmoWOHZsMQOsXEQjZdYs?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">McLaren 720S</h2>
+                    <h3>Highlight</h3>
+                    <p>Lightweight design and track-level performance</p>
+                    <h3>Price</h3>
+                    <p>RM1,400,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="section4" class="content-section">
+            <h2 class="category">Hypercar</h2>
+        <div class="main">
+            <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/g5DkpOjf9ZPW4iTR9jG0u1jn5KOd4qaZMrWHbak3orSX6hxibejz8SaBNKaP8ECNCdIHQF1RAspS3HLG0aSKoHbHDdyoZDzrRLdakVkEtotPVSEccey4k9NamqOiYBbAqTzk0X3KUebO8nfWEqhetIz6gpFa4fXFxHISg9TRRpJ3536hDGFCqbwMPiAbs29T?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Bugatti Chiron</h2>
+                    <h3>Highlight</h3>
+                    <p>One of the fastest and most powerful cars ever built</p>
+                    <h3>Price</h3>
+                    <p>RM14,000,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/kTNoY2Y1IJhUv2XIttXf2dwJChCYT6Do_vcnDI5BRKZDPtw-DdxudeBs4LFBRvZYdcXdrtg4K5KF_KrGslnbr49RiRJuEtnVzsQYV9z3qzqSCY9w0Ch9z-iVSV2q8XVi2luQuBmMqg7J6_SrPk-7N806MMZ4YEyfCf7SbgbUITn3rXUvPAD-xUqtdw7ZhmFQ?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Koenigsegg Jesko</h2>
+                    <h3>Highlight</h3>
+                    <p>Extreme speed engineering and advanced aerodynamics</p>
+                    <h3>Price</h3>
+                    <p>RM14,000,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/eRR0D7C1qFsxiF-u2zFLLMeuD_TzRxx0V7Y0Fe5l0cV7EZchfqhsgnA28rhA0LgbN_tQ3hjhLNqcnbNLiEOWW2TczdYS7KFNVmkLAALP8gZwX-WsCUewBWVj-JhkRzvNWyMKVVs_K8dtXYYsT0Sul8S0jYVTo855n1BIDigPVuU6N3h-Wij_hCq8JI0H3B-j?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Pagani Huayra</h2>
+                    <h3>Highlight</h3>
+                    <p>Artistic design with handcrafted luxury</p>
+                    <h3>Price</h3>
+                    <p>RM12,000,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+             <div class="card">
+                <div>
+                    <img src="https://images.openai.com/static-rsc-4/UdUd0FQYzUZoBa1araEtI37rzfbUc0dwu-bUYtLIDIEU2GSEFT9jVap3yRoAmrIR418h-SpPPh5pDUdPY8D6_hLz6XzNbO7_QOM-mbhLIVOWeaC1sRAsDlipSfxBTnlVzqzcz7vytkS1WpiDOeMNG-p3IvH-jLiHpyNFE61XrlxVuZwaJcw1cr9NEuFyAZHy?purpose=fullsize" alt="">
+                </div>
+                <div class="content">
+                    <h2 class="name">Aston Martin Valkyre</h2>
+                    <h3>Highlight</h3>
+                    <p>Formula 1-inspired design and performance</p>
+                    <h3>Price</h3>
+                    <p>RM15,000,000</p>
+                    <button>Purchase</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="section5" class="content-section">
+        <h1>Thanks For vsitng my website</h1>
+        <p>JX Car would like to sell our car to everyone</p>
+    </section>
+</body>
+</html>
